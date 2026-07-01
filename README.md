@@ -1,4 +1,4 @@
-# Implementação de Árvore 2-3 — PAA / EDA
+# Implementação de Árvore 2-3 — EDA
 
 Implementação de uma **Árvore 2-3** em Java, desenvolvida como trabalho extra da disciplina de Projeto e Análise de Algoritmos (PAA) / Estrutura de Dados Avançada (EDA) no curso de Ciência da Computação da UFC.
 
